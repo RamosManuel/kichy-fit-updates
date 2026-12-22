@@ -1,0 +1,43 @@
+{
+  "applicationId": "com.kichy.fit",
+  "versionCode": 22,
+  "versionName": "1.0.22",
+  "apkUrl": "https://raw.githubusercontent.com/RamosManuel/kichy-fit-updates/main/apk/KichyFit-1.0.22.apk",
+  "sha256": "daacd7053b5c843c1c5d645aee976e63b51ee705f62928b0a5b4adaff4b922a9",
+  "sizeBytes": 44960054,
+  "minSdk": 26,
+  "publishedAt": "2026-12-22T17:39:39Z",
+  "notes": "Protección del gasto de IA\n\n- La IA ahora viene apagada: activala en Ajustes → Inteligencia artificial cuando quieras usarla.\n- Límites: USD 0,20 por día, USD 5 por mes y 50 consultas pagas por día.\n- Antes de cada consulta se reserva el peor caso; si no entra en el límite, no se llama.\n- Sin reintentos automáticos, una consulta a la vez y sin duplicados.\n- Solo modelos con precio verificado; los errores de consumo incierto se cuentan al peor caso.\n- La IA nunca se usa en segundo plano.\n- Sin IA o con el límite alcanzado, todo lo local sigue funcionando.\n- Tus datos se conservan al actualizar.",
+  "changelog": [
+    {
+      "versionCode": 22,
+      "versionName": "1.0.22",
+      "publishedAt": "2026-12-22T17:39:39Z",
+      "notes": "Protección del gasto de IA\n\n- La IA ahora viene apagada: activala en Ajustes → Inteligencia artificial cuando quieras usarla.\n- Límites: USD 0,20 por día, USD 5 por mes y 50 consultas pagas por día.\n- Antes de cada consulta se reserva el peor caso; si no entra en el límite, no se llama.\n- Sin reintentos automáticos, una consulta a la vez y sin duplicados.\n- Solo modelos con precio verificado; los errores de consumo incierto se cuentan al peor caso.\n- La IA nunca se usa en segundo plano.\n- Sin IA o con el límite alcanzado, todo lo local sigue funcionando.\n- Tus datos se conservan al actualizar."
+    },
+    {
+      "versionCode": 18,
+      "versionName": "1.0.18",
+      "publishedAt": "2026-12-22T15:59:19Z",
+      "notes": "APK más liviana\n\n- La descarga pesa aproximadamente la mitad: se quitaron componentes para emuladores que los celulares no usan.\n- Tus datos se conservan al actualizar."
+    },
+    {
+      "versionCode": 16,
+      "versionName": "1.0.16",
+      "publishedAt": "2026-12-22T15:53:29Z",
+      "notes": "Kichy Fit con IA e identidad propia\n\n- Foto del plato: Kichy reconoce los alimentos y estima porciones en medida casera; ajustás con ½, ¾, Menos, Más o Doble antes de guardar.\n- Etiquetas y suplementos: primero código de barras y lectura en el teléfono, la IA solo si hace falta.\n- Chat con Kichy: le pedís registrar comidas, agua, peso o series, y siempre confirmás antes de guardar.\n- Nueva identidad: ícono, pantalla de bienvenida y Kichy con expresiones.\n- Reloj: botones para actualizar y abrir Mi Fitness cuando los datos están viejos.\n- Control de gastos de IA: tope mensual de USD 5 y consumo por función en Ajustes.\n- Tus datos se conservan al actualizar."
+    },
+    {
+      "versionCode": 9,
+      "versionName": "1.0.9",
+      "publishedAt": "2026-12-21T19:05:12Z",
+      "notes": "Prueba de actualización consecutiva\n\nVersión de control para comprobar la detección de una versión nueva sobre la anterior."
+    },
+    {
+      "versionCode": 8,
+      "versionName": "1.0.8",
+      "publishedAt": "2026-12-21T18:59:38Z",
+      "notes": "Actualizaciones desde la app\n\n- Busca versiones nuevas al abrir y cada ~12 h, con notificación.\n- Descarga con progreso y reintento; verifica SHA-256, identificador, versión y firma antes de instalar."
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "version": 3,
+  "enabled": true,
+  "defaultProvider": "anthropic",
+  "monthlyBudgetUsd": 5.0,
+  "dailyBudgetUsd": 0.2,
+  "dailyRequests": 50,
+  "providers": {
+    "anthropic": {
+      "model": "claude-haiku-5-5",
+      "inputPrice": 0.1,
+      "outputPrice": 0.5,
+      "thinking": "disabled"
+    },
+    "gemini": {
+      "model": "gemini-3.1-flash-lite",
+      "inputPrice": 0.25,
+      "outputPrice": 1.5
+    }
+  },
+  "features": {
+    "MEAL_PHOTO": {
+      "enabled": true,
+      "maxTokens": 1200
+    },
+    "LABEL": {
+      "enabled": true,
+      "maxTokens": 800
+    },
+    "SUPPLEMENT": {
+      "enabled": true,
+      "maxTokens": 500
+    },
+    "COMMAND": {
+      "enabled": true,
+      "maxTokens": 500
+    },
+    "CHAT": {
+      "enabled": true,
+      "maxTokens": 700
+    }
+  }
+}
